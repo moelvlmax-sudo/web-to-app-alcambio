@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Al Cambio</string>
-    <string name="title_activity_main">Al Cambio</string>
-    <string name="package_name">com.alcambio.app</string>
-    <string name="custom_url_scheme">com.alcambio.app</string>
+    <string name="app_name">Al Cambio Dev Dev</string>
+    <string name="title_activity_main">Al Cambio Dev Dev</string>
+    <string name="package_name">com.alcambio.dev</string>
+    <string name="custom_url_scheme">com.alcambio.dev</string>
 </resources>

@@ -1,4 +1,4 @@
-package com.alcambio.app;
+package com.alcambio.dev;
 
 import com.getcapacitor.BridgeActivity;
 

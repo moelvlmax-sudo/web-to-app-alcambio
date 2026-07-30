@@ -1,6 +1,6 @@
 {
-  "appId": "com.alcambio.app",
-  "appName": "Al Cambio",
+  "appId": "com.alcambio.dev",
+  "appName": "Al Cambio Dev",
   "webDir": "www",
   "server": {
     "url": "https://al-cambio-app.surge.sh",
